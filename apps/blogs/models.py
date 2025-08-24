@@ -11,7 +11,7 @@ class BaseModel(models.Model):
 
 class PostModel(BaseModel):
     title = models.CharField(max_length=255)
-    image = models.ImageField(upload_to=True)
+    image = models.ImageField(upload_to='posts/')
 
     def __str__(self):
         return self.title
